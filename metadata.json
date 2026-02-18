@@ -1,0 +1,5 @@
+{
+  "name": "SocialFlow Automator",
+  "description": "Headless browser orchestration for social media account provisioning with manual OTP verification support.",
+  "requestFramePermissions": []
+}
